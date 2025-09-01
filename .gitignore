@@ -1,0 +1,12 @@
+# Ignore build files
+/build/
+
+# Ignore logs
+*.log
+
+# Ignore environment files
+.env
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
